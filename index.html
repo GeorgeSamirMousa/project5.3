@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/all.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="fontawesome-free-7.1.0-web/css/all.min.css" />
+    <title>What's For Dinner</title>
+  </head>
+
+
+  <body class="main-bg">
+    <nav
+      class="navbar navbar-expand-lg bg-body-tertiar shadow bg-white justify-content-around"
+    >
+      <div class="container mx-2">
+        <a class="navbar-brand" href="#">
+          <div class="nav-header d-flex gap-3 align-items-center">
+            <div class="nav-header-icon">
+              <i
+                class="fa-solid fa-utensils text-white bg-main-color p-3 box-sizing my-rounded-circle"
+              ></i>
+            </div>
+            <div class="nav-header-content">
+              <h1 class="fs-4 m-0 fw-bolder">What's For Dinner</h1>
+              <p class="fs-6 m-0 text-secondary">Your daily meal inspiration</p>
+            </div>
+          </div>
+        </a>
+        <button
+          class="my-border navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mt-2 mt-md-0">
+            <li class="col-gray nav-item ms-3 d-flex align-items-center gap-2">
+              <i class="fa-solid fs-5 fa-bookmark"></i>
+              <p class="d-lg-none my-2">Saved Recipes</p>
+            </li>
+            <li class="col-gray nav-item ms-3 d-flex align-items-center gap-2">
+              <i class="fa-solid fs-5 fa-clock"></i>
+              <p class="d-lg-none my-2">Recent</p>
+            </li>
+            <li
+              class="col-gray nav-item ms-3 d-flex align-items-center gap-2 fa-gear"
+            >
+              <i class="fa-solid fs-5"></i>
+              <p class="d-lg-none my-2">Settings</p>
+            </li>
+            <li class="col-gray nav-item ms-3 d-flex align-items-center gap-2">
+              <img
+                src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-4.jpg"
+                class="nav-icon rounded-circle border border-1"
+                alt
+              />
+              <p class="d-lg-none my-2">Profile</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="container my-5" id="firstSection"></section>
+    </main>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
